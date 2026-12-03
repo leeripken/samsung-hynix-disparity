@@ -2,18 +2,18 @@
   "key": "samsung",
   "name": "삼성전자",
   "ticker": "005930",
-  "updated_at": "2026-12-03 11:59 KST",
+  "updated_at": "2026-12-03 17:59 KST",
   "updated_date": "2026-12-03",
-  "updated_time": "11:59",
-  "version_label": "2026-12-03 11:59 KST",
+  "updated_time": "17:59",
+  "version_label": "2026-12-03 17:59 KST",
   "zone_type": "kospi",
-  "current_drawdown": -44.8,
+  "current_drawdown": -44.9,
   "current_zone": "경계",
   "mdd_52w": -54.0,
   "mdd_all": -54.0,
-  "current_price": 200000,
+  "current_price": 199900,
   "high_52w_price": 362500,
-  "high_52w_drawdown": -44.8,
+  "high_52w_drawdown": -44.9,
   "chart": {
     "labels": [
       "2021-10-13",
@@ -2537,13 +2537,13 @@
       -47.3,
       -46.3,
       -47.0,
-      -44.8
+      -44.9
     ]
   },
   "history": [
     {
       "date": "2026-12-03",
-      "drawdown": -44.8,
+      "drawdown": -44.9,
       "zone": "경계"
     },
     {
