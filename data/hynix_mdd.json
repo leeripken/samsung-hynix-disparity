@@ -2,18 +2,18 @@
   "key": "hynix",
   "name": "SK하이닉스",
   "ticker": "000660",
-  "updated_at": "2026-12-11 09:04 KST",
-  "updated_date": "2026-12-11",
-  "updated_time": "09:04",
-  "version_label": "2026-12-11 09:04 KST",
+  "updated_at": "2026-12-12 05:00 KST",
+  "updated_date": "2026-12-12",
+  "updated_time": "05:00",
+  "version_label": "2026-12-12 05:00 KST",
   "zone_type": "kospi",
-  "current_drawdown": -59.3,
+  "current_drawdown": -59.1,
   "current_zone": "경계",
   "mdd_52w": -65.3,
   "mdd_all": -65.3,
-  "current_price": 1187000,
+  "current_price": 1194000,
   "high_52w_price": 2919000,
-  "high_52w_drawdown": -59.3,
+  "high_52w_drawdown": -59.1,
   "chart": {
     "labels": [
       "2021-10-21",
@@ -2537,13 +2537,13 @@
       -56.8,
       -57.8,
       -57.1,
-      -59.3
+      -59.1
     ]
   },
   "history": [
     {
       "date": "2026-12-11",
-      "drawdown": -59.3,
+      "drawdown": -59.1,
       "zone": "경계"
     },
     {
